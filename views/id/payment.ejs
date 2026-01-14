@@ -1,0 +1,76 @@
+<%- include('../partials/header', { title: 'Pembayaran', page: 'payment', lang: 'id', currentPath: '/payment' }) %>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <h1>Pembayaran</h1>
+            <p>Proses pembayaran yang mudah dan aman</p>
+        </div>
+    </section>
+
+    <section class="payment-section">
+        <div class="container">
+            <div class="payment-intro">
+                <h2>Alur Pembayaran</h2>
+                <p>Saya menggunakan sistem pembayaran yang transparan dan fleksibel untuk kenyamanan Anda.</p>
+            </div>
+
+            <div class="payment-steps">
+                <div class="payment-step">
+                    <div class="step-icon">1</div>
+                    <h3>Diskusi & Proposal</h3>
+                    <p>Setelah diskusi awal, Anda akan menerima proposal lengkap dengan rincian biaya dan timeline pengerjaan.</p>
+                </div>
+
+                <div class="payment-step">
+                    <div class="step-icon">2</div>
+                    <h3>Down Payment (50%)</h3>
+                    <p>Pembayaran awal sebesar 50% dari total biaya untuk memulai pengerjaan proyek.</p>
+                </div>
+
+                <div class="payment-step">
+                    <div class="step-icon">3</div>
+                    <h3>Pengerjaan</h3>
+                    <p>Proyek dikerjakan dengan update berkala. Revisi sesuai kesepakatan dapat dilakukan pada tahap ini.</p>
+                </div>
+
+                <div class="payment-step">
+                    <div class="step-icon">4</div>
+                    <h3>Pelunasan (50%)</h3>
+                    <p>Pembayaran sisa 50% dilakukan sebelum penyerahan file final dan hak akses penuh.</p>
+                </div>
+            </div>
+
+            <div class="payment-methods">
+                <h2>Metode Pembayaran</h2>
+                <p>Pembayaran dilakukan melalui <strong>Duitku</strong> atas nama pribadi Satria Dian Putra untuk kemudahan dan keamanan transaksi.</p>
+                <div class="payment-options">
+                    <div class="payment-option">
+                        <h4>Transfer Bank</h4>
+                        <p>BCA, Mandiri, BNI, BRI, dan bank lainnya via Duitku</p>
+                    </div>
+                    <div class="payment-option">
+                        <h4>E-Wallet</h4>
+                        <p>OVO, GoPay, Dana, ShopeePay via Duitku</p>
+                    </div>
+                    <div class="payment-option">
+                        <h4>QRIS</h4>
+                        <p>Pembayaran cepat menggunakan QRIS</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="payment-note">
+                <h3>Catatan Penting</h3>
+                <ul>
+                    <li>Semua pembayaran menggunakan akun pribadi melalui gateway Duitku</li>
+                    <li>Invoice resmi akan diberikan untuk setiap transaksi</li>
+                    <li>Revisi minor termasuk dalam paket, revisi major akan dikenakan biaya tambahan</li>
+                    <li>Refund hanya berlaku jika proyek dibatalkan sebelum pengerjaan dimulai</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</main>
+
+<%- include('../partials/footer', { lang: 'id' }) %>

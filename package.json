@@ -1,0 +1,17 @@
+{
+  "name": "swordaxe-website",
+  "version": "1.0.0",
+  "description": "Personal freelance website for Swordaxe by Satria Dian Putra",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "build": "echo 'Build successful - static assets ready'",
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1"
+  }
+}

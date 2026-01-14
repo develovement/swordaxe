@@ -1,0 +1,29 @@
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Swordaxe</h3>
+                    <p><%= lang === 'id' ? 'Layanan Kreatif & Digital Independen' : 'Independent Creative & Digital Services' %></p>
+                    <p class="footer-by"><%= lang === 'id' ? 'oleh' : 'by' %> Satria Dian Putra</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4><%= lang === 'id' ? 'Navigasi' : 'Navigation' %></h4>
+                        <a href="/<%= lang %>"><%= lang === 'id' ? 'Beranda' : 'Home' %></a>
+                        <a href="/<%= lang %>/services"><%= lang === 'id' ? 'Layanan' : 'Services' %></a>
+                        <a href="/<%= lang %>/about"><%= lang === 'id' ? 'Tentang' : 'About' %></a>
+                    </div>
+                    <div class="footer-col">
+                        <h4><%= lang === 'id' ? 'Lainnya' : 'More' %></h4>
+                        <a href="/<%= lang %>/payment"><%= lang === 'id' ? 'Pembayaran' : 'Payment' %></a>
+                        <a href="/<%= lang %>/contact"><%= lang === 'id' ? 'Kontak' : 'Contact' %></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <%= new Date().getFullYear() %> Swordaxe. <%= lang === 'id' ? 'Layanan freelance pribadi.' : 'Personal freelance services.' %></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

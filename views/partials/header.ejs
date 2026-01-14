@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="<%= lang %>">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> | Swordaxe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/<%= lang %>" class="logo">Swordaxe</a>
+            <div class="nav-links">
+                <a href="/<%= lang %>" class="<%= page === 'home' ? 'active' : '' %>"><%= lang === 'id' ? 'Beranda' : 'Home' %></a>
+                <a href="/<%= lang %>/services" class="<%= page === 'services' ? 'active' : '' %>"><%= lang === 'id' ? 'Layanan' : 'Services' %></a>
+                <a href="/<%= lang %>/about" class="<%= page === 'about' ? 'active' : '' %>"><%= lang === 'id' ? 'Tentang' : 'About' %></a>
+                <a href="/<%= lang %>/payment" class="<%= page === 'payment' ? 'active' : '' %>"><%= lang === 'id' ? 'Pembayaran' : 'Payment' %></a>
+                <a href="/<%= lang %>/contact" class="<%= page === 'contact' ? 'active' : '' %>"><%= lang === 'id' ? 'Kontak' : 'Contact' %></a>
+                <div class="lang-switch">
+                    <a href="/id<%= currentPath %>" class="<%= lang === 'id' ? 'active' : '' %>">ID</a>
+                    <span class="separator">/</span>
+                    <a href="/en<%= currentPath %>" class="<%= lang === 'en' ? 'active' : '' %>">EN</a>
+                </div>
+            </div>
+        </div>
+    </nav>
